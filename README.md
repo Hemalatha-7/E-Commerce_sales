@@ -1,10 +1,10 @@
-# Amazon Sales Dashboard — Excel
+#  Sales Dashboard — Excel
 
 ## 📊 Project Overview
 
-This is an Excel-based Amazon Sales Dashboard created as a learning project while developing my data analytics skills.
+This is an Excel-based  Sales Dashboard created as a learning project while developing my data analytics skills.
 
-The project uses an Amazon sales dataset and demonstrates how Microsoft Excel can be used to clean, organize, analyze, and visualize data through an interactive dashboard.
+The project uses an  sales dataset and demonstrates how Microsoft Excel can be used to clean, organize, analyze, and visualize data through an interactive dashboard.
 
 The dashboard was developed with the help of a YouTube tutorial, which I used as a learning reference to practice Excel dashboard development and understand how different Excel features work together.
 
